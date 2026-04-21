@@ -1,0 +1,7 @@
+mne
+numpy
+pandas
+matplotlib
+scipy
+PyWavelets
+jupyter
